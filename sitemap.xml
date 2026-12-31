@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://baggottsbots.github.io/beaufort-gop/events/</loc>
+    <lastmod>2026-12-31T02:13:17.110Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://baggottsbots.github.io/beaufort-gop/elected-officials/</loc>
     <lastmod>2026-12-31T02:12:59.926Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -43,11 +48,6 @@
   <url>
     <loc>https://baggottsbots.github.io/beaufort-gop/events/2027-q1-business-meeting/</loc>
     <lastmod>2026-12-31T02:10:37.359Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://baggottsbots.github.io/beaufort-gop/events/</loc>
-    <lastmod>2026-12-31T02:09:27.988Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
