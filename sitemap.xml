@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://baggottsbots.github.io/beaufort-gop/2026-election/</loc>
+    <lastmod>2026-12-31T02:12:13.373Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://baggottsbots.github.io/beaufort-gop/</loc>
     <lastmod>2026-12-31T02:11:54.624Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -38,11 +43,6 @@
   <url>
     <loc>https://baggottsbots.github.io/beaufort-gop/documents/</loc>
     <lastmod>2026-12-31T02:10:07.338Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://baggottsbots.github.io/beaufort-gop/2026-election/</loc>
-    <lastmod>2026-12-31T02:09:39.537Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
